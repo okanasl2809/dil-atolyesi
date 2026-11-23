@@ -1,9 +1,9 @@
 {
- "v": "2026.11.19-1",
+ "v": "2026.11.22-1",
  "notes": [
-  "✍️ Yeni: Cümle Atölyesi — öğrendiğin kelime ve gramerle cümle kur, sesli söyleyerek konuşma pratiği yap.",
-  "🧩 Karışık pratik (diz · eksik parça · sesli söyle) ve 🏗️ Cümle kurucu (11 gramer kalıbı, Türkçeden İngilizceye) eklendi.",
-  "🔁 Kurduğun cümlelerdeki kelimeler akıllı tekrara girer; Öğren sekmesinde \"Cümle kurma\".",
+  "🔒 Uygulama artık erişim kodu ile açılıyor; kodu, uygulamayı sana öneren kişiden iste (bir kez girilir, hatırlanır).",
+  "🛡️ Kod ve içerik korundu: kaynak sıkıştırılıp okunamaz hâle getirildi.",
+  "⚡ Dosya küçüldü, uygulama biraz daha hızlı açılıyor.",
   "✅ İlerlemen, puanların ve serin aynen duruyor."
  ]
 }
