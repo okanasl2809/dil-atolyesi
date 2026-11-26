@@ -1,8 +1,10 @@
 {
- "v": "2026.11.26-1",
+ "v": "2026.11.26-2",
  "notes": [
-  "🧭 Yeni: Akıllı program koçu — plan kurarken seviyene, hedefine ve kalan süreye göre günlük süre, gün ve odak önerir; nedenini açıklar, tek dokunuşla oluşturur.",
-  "✍️ İstersen \"ayarları kendim seçeyim\" ile her şeyi elle de ayarlayabilirsin.",
+  "👥 Yeni: Arkadaşlar! Özel bir grup kur ya da arkadaşının 6 haneli koduyla katıl.",
+  "🏆 Haftalık sıralama, en çok gelişen ve en uzun seri rozetleri, birlikte ulaşılan grup hedefi.",
+  "📚 Grupta herkes her hafta aynı 15 kelimeyi çalışıyor: 'Birlikte çalış' ile öğren, kimin kaçını bildiğini gör.",
+  "🔒 İsteğe bağlı: yalnızca takma adın ve puanların grubunla paylaşılır. Ayrıntısı Hakkında › Gizlilik'te.",
   "✅ İlerlemen, puanların ve serin aynen duruyor."
  ]
 }
