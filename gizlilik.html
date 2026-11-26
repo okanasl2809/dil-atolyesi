@@ -30,7 +30,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
 <body>
 <main>
 <div class="hero"><h1>Gizlilik Politikası</h1><p>Dil Atölyesi: YDS ve İngilizce · KVKK aydınlatma metni dahil</p></div>
-<p class="meta">Yürürlük ve son güncelleme: 27 Kasım 2026 · <a href="#en">English summary</a></p>
+<p class="meta">Yürürlük ve son güncelleme: 28 Kasım 2026 · <a href="#en">English summary</a></p>
 
 <div class="sum"><b>Kısaca</b><ul>
 <li>Hesap açman gerekmez; e-posta, telefon ya da kimlik bilgisi istenmez.</li>
@@ -40,7 +40,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
 <li>Verilerini uygulamadan istediğin an indirebilir ya da kalıcı olarak silebilirsin.</li>
 </ul></div>
 
-<nav class="toc" aria-label="İçindekiler"><a href="#s1">Veri sorumlusu</a><a href="#s2">Veriler</a><a href="#s3">Amaç</a><a href="#s4">Hukuki sebep</a><a href="#s5">Paylaşım</a><a href="#s5a">Arkadaşlar</a><a href="#s6">Saklama ve silme</a><a href="#s7">İzinler</a><a href="#s8">Güvenlik</a><a href="#s9">Çocuklar</a><a href="#s10">Hakların</a><a href="#s11">İletişim</a></nav>
+<nav class="toc" aria-label="İçindekiler"><a href="#s1">Veri sorumlusu</a><a href="#s2">Veriler</a><a href="#s3">Amaç</a><a href="#s4">Hukuki sebep</a><a href="#s5">Paylaşım</a><a href="#s5a">Arkadaşlar</a><a href="#s5b">Bulut yedeği</a><a href="#s5c">Erişim kodu</a><a href="#s6">Saklama ve silme</a><a href="#s7">İzinler</a><a href="#s8">Güvenlik</a><a href="#s9">Çocuklar</a><a href="#s10">Hakların</a><a href="#s11">İletişim</a></nav>
 
 <section id="s1"><h2><span>1.</span> Veri sorumlusu</h2>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu, Dil Atölyesi uygulamasının geliştiricisi <b>Okan Asl</b>'dır.</p></section>
@@ -71,6 +71,13 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
 <p>Gerçek adın, e-postan, telefonun, yazdıkların ya da çalıştığın içerik gönderilmez. Hesap açılmaz; cihazına isimsiz (anonim) bir kimlik verilir. Gruplar listelenemez; bir grubu yalnızca 6 haneli kodunu bilenler görebilir ve herkes yalnızca kendi kaydını değiştirebilir.</p>
 <p><b>Rızanı geri almak ve silmek:</b> Gruptan ayrıldığında o gruptaki kaydın; <b>Arkadaşlar › Arkadaşlar'dan tamamen çık</b> ile tüm kayıtların sunucudan silinir. Grubu kuran kişi grubu tamamen silebilir. Kendi ilerlemen bundan etkilenmez.</p></section>
 
+<section id="s5b"><h2><span>5b.</span> İsteğe bağlı bulut yedeği</h2>
+<p>Bulut yedeğini açarsan sana 20 karakterlik bir <b>kurtarma kodu</b> verilir. İlerlemen cihazında bu koddan türetilen anahtarla <b>şifrelenir</b> (PBKDF2 + AES-256-GCM) ve yalnızca şifreli hâli Google Firebase'in Avrupa Birliği'ndeki sunucularına kaydedilir. Anahtar sunucuya hiç gönderilmez; bu yüzden ne biz ne de Google yedeğinin içeriğini okuyabilir. Kodu kaybedersen yedek açılamaz.</p>
+<p>Yedeği uygulamada <b>Ben › Defter › Bulut yedeği › Kapat ve buluttan sil</b> ile istediğin an silebilirsin. Hukuki sebep: bu özelliği kendin açtığın için açık rızan (KVKK m.5/1, m.9).</p></section>
+
+<section id="s5c"><h2><span>5c.</span> Erişim kodu</h2>
+<p>Uygulamaya girmek için uygulama sahibinin verdiği bir kod gerekir. Sana <b>kişiye özel</b> bir kod verildiyse, bu kodun <b>en son ne zaman kullanıldığı</b> ve <b>kaç gün kullanıldığı</b> bilgisi Google Firebase'de (AB) tutulur ve yalnızca uygulama sahibi görür; kodun kime verildiğini o bilir. Bu bilgi, erişimi yönetmek (kod vermek ya da kapatmak) için kullanılır. Ortak kod kullanıyorsan bu bilgi oluşmaz. Başka hiçbir kullanım verisi toplanmaz.</p></section>
+
 <section id="s6"><h2><span>6.</span> Ne kadar saklanır, nasıl silinir?</h2>
 <p>Sen silene kadar. Silmek için uygulamada <b>Ben › Hakkında › Verilerin › Kaydımı kalıcı olarak sil</b>'e dokun ve onay için SİL yaz. Bu işlem o kişiye ait tüm ilerlemeyi ve günlük yedeği cihazdan siler. Uygulamayı kaldırmak da tüm verileri siler. Telefonunun İndirilenler klasörüne kaydedilmiş yedek dosyaları varsa onları da dosya yöneticisinden silebilirsin.</p>
 <p>Verilerinin bir kopyasını almak için: <b>Ben › Hakkında › Verilerimi indir</b>.</p></section>
@@ -96,12 +103,13 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
 <div class="label">
 <div><span>Data collected</span><b>None by default</b></div>
 <div><span>Optional "Friends" groups</span><b>Nickname &amp; points (Firebase, EU)</b></div>
+<div><span>Optional cloud backup</span><b>End-to-end encrypted (Firebase, EU)</b></div>
 <div><span>Data shared with third parties</span><b>None</b></div>
 <div><span>Ads, analytics, tracking</span><b>None</b></div>
 <div><span>Account required</span><b>No</b></div>
 <div><span>Data deletion</span><b>In-app, any time</b></div>
 </div>
-<p>Dil Atölyesi ("Language Workshop"), developed by Okan Asl, stores your name and learning progress only on your device. Nothing is sent to the developer or to any third party, except in the optional "Friends" feature: if you join a group, your chosen nickname, avatar, points, which days you studied (last 30 days, yes/no), streak, level, daily duel result and shared-word count are stored on Google Firebase servers in the EU (with your explicit consent) and are visible only to members of that group. Preset encouragement messages (no free text) go only to the recipient and are deleted from the server once read. No account, email or real name is needed; leaving a group deletes your record from the server. The optional microphone is used only during speaking exercises; recordings are not stored by the app (speech-to-text is handled by your device's speech service). You can export your data (Me › About › Download my data) or permanently delete it (Me › About › Your data › Delete my record) at any time; uninstalling the app also removes all data. The app is intended for learners aged 13 and over. Contact: <a href="https://github.com/okanasl2809/dil-atolyesi/issues">GitHub issues</a>. Effective date: 27 November 2026.</p></section>
+<p>Dil Atölyesi ("Language Workshop"), developed by Okan Asl, stores your name and learning progress only on your device. Nothing is sent to the developer or to any third party, except in the optional "Friends" feature: if you join a group, your chosen nickname, avatar, points, which days you studied (last 30 days, yes/no), streak, level, daily duel result and shared-word count are stored on Google Firebase servers in the EU (with your explicit consent) and are visible only to members of that group. Preset encouragement messages (no free text) go only to the recipient and are deleted from the server once read. The optional cloud backup is encrypted on your device with a recovery code only you hold (AES-256); the server stores only ciphertext. If you were given a personal access code, the app owner can see when that code was last used and on how many days. No account, email or real name is needed; leaving a group deletes your record from the server. The optional microphone is used only during speaking exercises; recordings are not stored by the app (speech-to-text is handled by your device's speech service). You can export your data (Me › About › Download my data) or permanently delete it (Me › About › Your data › Delete my record) at any time; uninstalling the app also removes all data. The app is intended for learners aged 13 and over. Contact: <a href="https://github.com/okanasl2809/dil-atolyesi/issues">GitHub issues</a>. Effective date: 28 November 2026.</p></section>
 
 <footer>© 2026 Okan Asl · Dil Atölyesi; ÖSYM, YDS, e-YDS veya YÖKDİL ile bağlantılı değildir.<br><a href="./">Uygulamayı aç</a></footer>
 </main>
