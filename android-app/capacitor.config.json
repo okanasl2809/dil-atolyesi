@@ -1,0 +1,19 @@
+{
+  "appId": "io.github.okanasl2809.dilatolyesi",
+  "appName": "Dil Atölyesi",
+  "webDir": "www",
+  "server": {
+    "url": "https://okanasl2809.github.io/dil-atolyesi/",
+    "androidScheme": "https",
+    "errorPath": "offline.html"
+  },
+  "android": {
+    "appendUserAgent": "DilAtolyesiAndroid/1",
+    "allowMixedContent": false,
+    "captureInput": true
+  },
+  "plugins": {
+    "SystemBars": { "insetsHandling": "css", "initialViewportFitValueHint": "cover" },
+    "LocalNotifications": { "smallIcon": "ic_stat_notify", "iconColor": "#3A5BEB" }
+  }
+}

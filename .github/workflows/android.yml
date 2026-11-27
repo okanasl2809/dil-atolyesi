@@ -1,0 +1,60 @@
+name: Android (Google Play) paketi
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['android-app/**', '.github/workflows/android.yml']
+permissions:
+  contents: write
+concurrency: { group: android-build, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: android-actions/setup-android@v3
+      - name: Derle (imzasız AAB)
+        working-directory: android-app
+        shell: bash
+        run: |
+          set -euo pipefail
+          exec > >(tee build.log) 2>&1
+          npm install --no-audit --no-fund
+          npx cap add android
+          npx capacitor-assets generate --android --iconBackgroundColor '#2A44C8' --iconBackgroundColorDark '#0E1630' --splashBackgroundColor '#2A44C8' --splashBackgroundColorDark '#0E1630'
+          cp res/drawable/ic_stat_notify.xml android/app/src/main/res/drawable/
+          python3 - <<'PY'
+          import re
+          p='android/app/src/main/AndroidManifest.xml';s=open(p).read()
+          if 'xmlns:tools' not in s: s=s.replace('<manifest ','<manifest xmlns:tools="http://schemas.android.com/tools" ',1)
+          s=s.replace('</manifest>','    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" tools:node="remove"/>\n</manifest>')
+          open(p,'w').write(s)
+          g='android/app/build.gradle';t=open(g).read()
+          import os
+          rn=int(os.environ['RUN'])
+          t=re.sub(r'versionCode \d+','versionCode %d'%(1000+rn),t)
+          t=re.sub(r'versionName "[^"]*"','versionName "1.0.%d"'%rn,t)
+          open(g,'w').write(t)
+          print(open(g).read()[:1500])
+          PY
+          grep -n "SdkVersion" android/variables.gradle
+          cd android && ./gradlew bundleRelease --no-daemon --stacktrace
+          ls -la app/build/outputs/bundle/release/
+        env:
+          RUN: ${{ github.run_number }}
+      - name: Çıktıyı android-build dalına koy
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p /tmp/out
+          cp android-app/android/app/build/outputs/bundle/release/app-release.aab /tmp/out/dil-atolyesi-unsigned.aab 2>/dev/null || true
+          cp android-app/build.log /tmp/out/ 2>/dev/null || true
+          echo "run=${{ github.run_number }} versionCode=$((1000+${{ github.run_number }})) sha=${{ github.sha }} status=${{ job.status }}" > /tmp/out/info.txt
+          cd /tmp/out && git init -q && git checkout -q -b android-build && git add -A
+          git -c user.name=build-bot -c user.email=build-bot@users.noreply.github.com commit -qm "build ${{ github.run_number }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" android-build

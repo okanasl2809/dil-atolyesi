@@ -1,0 +1,5 @@
+android-app/node_modules/
+android-app/android/
+android-app/build.log
+*.jks
+*.keystore
