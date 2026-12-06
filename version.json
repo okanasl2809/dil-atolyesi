@@ -1,11 +1,11 @@
 {
- "v": "2026.11.28-2",
+ "v": "2026.12.06-1",
  "notes": [
-  "☁️ Yeni: Bulut yedeği! Ben › Defter › Bulut yedeği. İlerlemen şifrelenip saklanır; telefon değişse de kurtarma koduyla geri gelir.",
-  "🎧 Dinleme turu ve ⏱️ 4-3-2 akıcılık alıştırması (aynı konuyu 4, 3, 2 dakikada anlat) Pratik'te.",
-  "🔗 Eşdizimler: make a decision, heavy rain, depend on… YDS boşluk sorularının anahtarı, 123 kalıp.",
-  "🧠 Kelime tekrarı artık daha akıllı (FSRS): bildiğin kelimeleri daha seyrek, zorlandıklarını daha sık sorar.",
-  "🔔 Günlük hatırlatıcı: Ben › Defter › Ayarlar.",
+  "🛡️ Kod tekrar sorulup ilerleme kaybolma sorunu için koruma: kayıtların artık telefonda ikinci bir yerde de saklanıyor. Tarayıcı silerse açılışta kendiliğinden geri gelir.",
+  "☁️ Bulut yedeği kapalıysa Bugün'de \"İlerlemeni güvene al\" kartı çıkar; bir dokunuşla aç, her gün kendiliğinden yedeklensin.",
+  "📋 Yeni: Hazır çalışma programları! Sıfırdan İngilizce, hafif tempo, konuşma, YDS'ye 3 ay, YDS son 30 gün, çalışırken YDS. Bugün sayfasından seç, hemen başla.",
+  "🎨 Görünüm: 6 vurgu rengi ve tema seçimi Ben › Defter › Ayarlar'da.",
+  "↩️ Telefon uygulamayı arka planda kapatırsa açınca kaldığın sekmeye döner.",
   "✅ İlerlemen, puanların ve serin aynen duruyor."
  ]
 }
