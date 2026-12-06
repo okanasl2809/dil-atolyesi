@@ -28,7 +28,9 @@ Uygulama internet olmadan da açılır ve kayıtlı verilerini gösterir; yapay 
 - ATS ve "günde 200 CV okuyan müdür" gözüyle bağımsız son tarama, kalan bayrakların otomatik düzeltilmesi
 - **Eksikleri tamamla:** boşlukları rakam uydurmadan açıklayıcı cümlelere çevirir, ilandaki eksik terimleri ekler, ek talimatlarınla tekrar tekrar düzenleyip yeniden puanlar
 - Doğruluk kontrolü: yeni CV'deki her rakam ve terim orijinal CV'nle karşılaştırılır
-- Tek sütunlu, tablosuz, ATS dostu Word (.docx) ve metni seçilebilir PDF çıktısı
+- Tek sütunlu, tablosuz, ATS dostu Word (.docx) ve metni seçilebilir PDF çıktısı; Word'de gerçek başlık stilleri ve madde listeleri
+- Üç ATS uyumlu şablon: Modern, Klasik, Kompakt
+- **Dosya okuma testi:** indirilecek Word ve PDF dosyası uygulama içinde üretilip bir ATS gibi geri okunur (ad, iletişim, bölüm başlıkları, rol/şirket/tarih, anahtar kelimeler, Türkçe karakterler)
 - Ön yazı, LinkedIn mesajı, LinkedIn profil önerisi, mülakat soruları
 
 **Diğer bölümler**
