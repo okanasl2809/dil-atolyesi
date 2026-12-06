@@ -1,11 +1,10 @@
 {
- "v": "2026.12.06-1",
+ "v": "2026.12.06-2",
  "notes": [
-  "🛡️ Kod tekrar sorulup ilerleme kaybolma sorunu için koruma: kayıtların artık telefonda ikinci bir yerde de saklanıyor. Tarayıcı silerse açılışta kendiliğinden geri gelir.",
-  "☁️ Bulut yedeği kapalıysa Bugün'de \"İlerlemeni güvene al\" kartı çıkar; bir dokunuşla aç, her gün kendiliğinden yedeklensin.",
-  "📋 Yeni: Hazır çalışma programları! Sıfırdan İngilizce, hafif tempo, konuşma, YDS'ye 3 ay, YDS son 30 gün, çalışırken YDS. Bugün sayfasından seç, hemen başla.",
+  "🛡️ Android için ek koruma: Chrome'un ana ekrana yüklenmemiş sitelerin kayıtlarını silmesi kod sorup ilerlemeyi siliyordu. Bugün sayfasındaki \"📲 Uygulamayı yükle\" ile uygulamayı ana ekrana kur; kayıtların korunur.",
+  "🔐 Kodu bir kez girmen yeter; tarayıcı kayıtları silse bile açılışta ilerlemen telefondaki yedekten geri gelir.",
+  "📋 Hazır çalışma programları: Sıfırdan İngilizce, hafif tempo, konuşma, YDS'ye 3 ay, YDS son 30 gün, çalışırken YDS.",
   "🎨 Görünüm: 6 vurgu rengi ve tema seçimi Ben › Defter › Ayarlar'da.",
-  "↩️ Telefon uygulamayı arka planda kapatırsa açınca kaldığın sekmeye döner.",
   "✅ İlerlemen, puanların ve serin aynen duruyor."
  ]
 }
