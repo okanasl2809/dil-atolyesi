@@ -1,10 +1,10 @@
 {
- "v": "2026.12.07-1",
+ "v": "2026.12.07-2",
  "notes": [
-  "📖 Kitap ve okuma sorularında yanlış yapınca artık cevabın metinde geçtiği cümle gösteriliyor.",
-  "⚡ Uygulama biraz daha hızlı açılıyor.",
-  "🌙 Koyu temada seviye rozetleri ve bazı düğme yazıları daha okunaklı.",
-  "🛡️ Android koruması, hazır çalışma programları ve renk temaları önceki güncellemeden aynen devam ediyor.",
+  "🎮 Oyundan sekmeyle çıkınca \"Kelime yarışı\" ve \"Günün oyunu\" arka planda devam edip seni oyuna geri çekebiliyordu; düzeltildi. 4-3-2 konuşma alıştırması da çıkınca mikrofonu kapatıyor.",
+  "📝 Denemeler › İngilizce testleri'ndeki seviye çipleri (A1…C2) bazen hiçbir şey yapmıyordu; düzeltildi.",
+  "📱 Küçük ekranlı telefonlarda çok büyük yazı seçiliyken bazı sayfalar ekrandan taşıyordu; düzeltildi.",
+  "📖 Okuma sorularında yanlışta metinden ilgili cümle, koyu temada daha okunaklı rozetler (önceki güncellemeden).",
   "✅ İlerlemen, puanların ve serin aynen duruyor."
  ]
 }
