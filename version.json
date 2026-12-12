@@ -1,11 +1,9 @@
 {
- "v": "2026.12.12-4",
+ "v": "2026.12.12-5",
  "notes": [
-  "🏙️ İngilizce Şehrim yenilendi: arkada boğaz köprüsü, cami ve gökdelenlerle uzak şehir siluetı, taş sahil yolu ve lambalar, ağaçlı caddeler, yürüyen insanlar, vapur, inşaat vinçleri.",
-  "🌅 Şehir gerçek gün ışığına göre değişir: gündüz aydınlık, akşam gün batımı, gece karanlık; pencereler ve köprü ışıkları yanar.",
-  "🌦️ Şehrin, seçtiğin yerin gerçek havasını gösterir: yağmur, kar, sis, fırtına. Şehir sayfasındaki 🌦️ düğmesinden yer seçebilir ya da önizleyebilirsin.",
-  "🇹🇷 Türk bayrağı gece projektörle aydınlanır, gündüz kumaşında ışık parlar, rüzgâr arttıkça daha hızlı dalgalanır.",
-  "🔊 Kelime kartının ön yüzünde de 🔊 düğmesi var; Play uygulamasında sesler Android'in kendi okumasıyla çalışır.",
+  "🎨 Yeni görünüm: alt menü artık tam genişlikte, yüzen ve yuvarlak köşeli; seçili sekme renkli olarak öne çıkıyor.",
+  "📱 Kartlar, düğmeler ve bölüm seçiciler (Dersler · Pratik · Kütüphane gibi) modern mobil uygulama tarzında yenilendi; açık ve koyu temada.",
+  "🏙️ İngilizce Şehrim: gün ışığı, gerçek hava durumu, aydınlatılmış Türk bayrağı (önceki güncellemeden) aynen devam ediyor.",
   "✅ İlerlemen, puanların, serin ve şehrin aynen duruyor."
  ]
 }
