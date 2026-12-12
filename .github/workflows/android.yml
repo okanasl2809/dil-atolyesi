@@ -41,7 +41,7 @@ jobs:
           import re
           p='android/app/src/main/AndroidManifest.xml';s=open(p).read()
           if 'xmlns:tools' not in s: s=s.replace('<manifest ','<manifest xmlns:tools="http://schemas.android.com/tools" ',1)
-          s=s.replace('</manifest>','    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" tools:node="remove"/>\n</manifest>')
+          s=s.replace('</manifest>','    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" tools:node="remove"/>\n    <uses-permission android:name="android.permission.RECORD_AUDIO"/>\n    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>\n</manifest>')
           open(p,'w').write(s)
           g='android/app/build.gradle';t=open(g).read()
           import os

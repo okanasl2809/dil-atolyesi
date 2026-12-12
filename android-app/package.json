@@ -1,7 +1,7 @@
 {
   "name": "dil-atolyesi-android",
   "private": true,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Dil Atölyesi Android paketi (Capacitor). Uygulama içeriği https://okanasl2809.github.io/dil-atolyesi/ adresinden yüklenir; her web yayını uygulamaya anında gelir.",
   "scripts": {
     "sync": "cap sync android"
