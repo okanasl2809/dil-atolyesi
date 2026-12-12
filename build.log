@@ -1,0 +1,544 @@
+npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
+npm warn deprecated tar@6.2.1: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+npm warn deprecated glob@9.3.5: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+
+added 225 packages in 7s
+✔ Adding native android project in android in 20.25ms
+✔ add in 20.71ms
+✔ Copying web assets from www to android/app/src/main/assets/public in 1.48ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 242.76μs
+✔ copy android in 6.79ms
+✔ Updating Android plugins in 601.62μs
+[info] Found 5 Capacitor plugins for android:
+       @capacitor/app@8.1.2
+       @capacitor/local-notifications@8.3.1
+       @capacitor/preferences@8.0.1
+       @capacitor-community/text-to-speech@8.0.2
+       @capacitor-community/speech-recognition@8.0.0
+✔ update android in 12.52ms
+✔ Syncing Gradle in 104.47μs
+[success] android platform added!
+Follow the Developer Workflow guide to get building:
+https://capacitorjs.com/docs/basics/workflow
+[log] xml(load) at /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/AndroidManifest.xml
+[log] xml(load) Found root namespaces in XML file: http://schemas.android.com/apk/res/android
+Generating assets for android
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-ldpi/ic_launcher.png (719 B)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-mdpi/ic_launcher.png (1.15 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png (2.09 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png (3.12 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png (5.11 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png (7.23 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-ldpi/ic_launcher_round.png (1.49 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png (2.01 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png (3.01 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png (4.15 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png (6.14 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png (8.21 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-ldpi/ic_launcher_foreground.png (583 B)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png (758 B)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png (1.09 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png (1.53 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png (2.4 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png (3.2 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-ldpi/ic_launcher_background.png (143 B)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-mdpi/ic_launcher_background.png (173 B)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-hdpi/ic_launcher_background.png (271 B)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xhdpi/ic_launcher_background.png (341 B)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_background.png (700 B)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_background.png (1.02 KB)
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+CREATE android icon /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable/splash.png (7.97 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-ldpi/splash.png (4.71 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-mdpi/splash.png (7.94 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-hdpi/splash.png (15.29 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-xhdpi/splash.png (26.97 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-xxhdpi/splash.png (40.21 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-xxxhdpi/splash.png (57.41 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-ldpi/splash.png (4.71 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-mdpi/splash.png (7.97 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-hdpi/splash.png (15.37 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-xhdpi/splash.png (29.31 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-xxhdpi/splash.png (43.06 KB)
+CREATE android splash /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-xxxhdpi/splash.png (56.41 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-night/splash.png (4.73 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-night-ldpi/splash.png (4.73 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-night-mdpi/splash.png (7.98 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-night-hdpi/splash.png (15.27 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-night-xhdpi/splash.png (27.22 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-night-xxhdpi/splash.png (40.1 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-land-night-xxxhdpi/splash.png (57.75 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-night-ldpi/splash.png (4.72 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-night-mdpi/splash.png (8 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-night-hdpi/splash.png (15.34 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-night-xhdpi/splash.png (29.53 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-night-xxhdpi/splash.png (42.98 KB)
+CREATE android splash-dark /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/app/src/main/res/drawable-port-night-xxxhdpi/splash.png (56.62 KB)
+
+
+Totals:
+android: 74 generated, 688.83 KB total
+apply plugin: 'com.android.application'
+
+android {
+    namespace = "io.github.okanasl2809.dilatolyesi"
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "io.github.okanasl2809.dilatolyesi"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 1008
+        versionName "1.0.8"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+repositories {
+    flatDir{
+        dirs '../capacitor-cordova-android-plugins/src/main/libs', 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
+   
+2:    minSdkVersion = 24
+3:    compileSdkVersion = 36
+4:    targetSdkVersion = 36
+Downloading https://services.gradle.org/distributions/gradle-8.14.3-all.zip
+.....................10%.....................20%......................30%.....................40%......................50%.....................60%.....................70%......................80%.....................90%......................100%
+
+Welcome to Gradle 8.14.3!
+
+Here are the highlights of this release:
+ - Java 24 support
+ - GraalVM Native Image toolchain selection
+ - Enhancements to test reporting
+ - Build Authoring improvements
+
+For more details see https://docs.gradle.org/8.14.3/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :capacitor-cordova-android-plugins
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :capacitor-android:preBuild UP-TO-DATE
+> Task :capacitor-android:preReleaseBuild UP-TO-DATE
+> Task :capacitor-android:processReleaseNavigationResources
+> Task :capacitor-app:preBuild UP-TO-DATE
+> Task :capacitor-app:preReleaseBuild UP-TO-DATE
+> Task :capacitor-app:processReleaseNavigationResources
+> Task :capacitor-community-speech-recognition:preBuild UP-TO-DATE
+> Task :capacitor-community-speech-recognition:preReleaseBuild UP-TO-DATE
+> Task :capacitor-community-speech-recognition:processReleaseNavigationResources
+> Task :capacitor-community-text-to-speech:preBuild UP-TO-DATE
+> Task :capacitor-community-text-to-speech:preReleaseBuild UP-TO-DATE
+> Task :capacitor-community-text-to-speech:processReleaseNavigationResources
+> Task :capacitor-cordova-android-plugins:preBuild UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:preReleaseBuild UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:processReleaseNavigationResources
+> Task :capacitor-local-notifications:preBuild UP-TO-DATE
+> Task :capacitor-local-notifications:preReleaseBuild UP-TO-DATE
+> Task :capacitor-local-notifications:processReleaseNavigationResources
+> Task :capacitor-preferences:preBuild UP-TO-DATE
+> Task :capacitor-preferences:preReleaseBuild UP-TO-DATE
+> Task :capacitor-preferences:processReleaseNavigationResources
+> Task :app:processReleaseNavigationResources
+> Task :app:generateReleaseResValues
+> Task :app:compileReleaseNavigationResources
+> Task :capacitor-android:generateReleaseResValues
+> Task :capacitor-android:generateReleaseResources
+> Task :capacitor-android:packageReleaseResources
+> Task :capacitor-app:generateReleaseResValues
+> Task :capacitor-app:generateReleaseResources
+> Task :capacitor-app:packageReleaseResources
+> Task :capacitor-community-speech-recognition:generateReleaseResValues
+> Task :capacitor-community-speech-recognition:generateReleaseResources
+> Task :capacitor-community-speech-recognition:packageReleaseResources
+> Task :capacitor-community-text-to-speech:generateReleaseResValues
+> Task :capacitor-community-text-to-speech:generateReleaseResources
+> Task :capacitor-community-text-to-speech:packageReleaseResources
+> Task :capacitor-cordova-android-plugins:generateReleaseResValues
+> Task :capacitor-cordova-android-plugins:generateReleaseResources
+> Task :capacitor-cordova-android-plugins:packageReleaseResources
+> Task :capacitor-local-notifications:generateReleaseResValues
+> Task :capacitor-local-notifications:generateReleaseResources
+> Task :capacitor-local-notifications:packageReleaseResources
+> Task :capacitor-preferences:generateReleaseResValues
+> Task :capacitor-preferences:generateReleaseResources
+> Task :capacitor-preferences:packageReleaseResources
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :capacitor-android:extractDeepLinksRelease
+> Task :capacitor-app:extractDeepLinksRelease
+> Task :capacitor-community-speech-recognition:extractDeepLinksRelease
+> Task :capacitor-app:processReleaseManifest
+> Task :capacitor-community-text-to-speech:extractDeepLinksRelease
+> Task :capacitor-android:processReleaseManifest
+> Task :capacitor-cordova-android-plugins:extractDeepLinksRelease
+> Task :capacitor-community-speech-recognition:processReleaseManifest
+> Task :capacitor-local-notifications:extractDeepLinksRelease
+> Task :capacitor-community-text-to-speech:processReleaseManifest
+> Task :capacitor-preferences:extractDeepLinksRelease
+> Task :capacitor-cordova-android-plugins:processReleaseManifest
+> Task :capacitor-local-notifications:processReleaseManifest
+> Task :capacitor-preferences:processReleaseManifest
+> Task :capacitor-android:writeReleaseAarMetadata
+> Task :capacitor-app:writeReleaseAarMetadata
+> Task :app:processReleaseMainManifest
+> Task :app:mergeReleaseResources
+> Task :app:processReleaseManifest
+> Task :app:processApplicationManifestReleaseForBundle
+> Task :capacitor-community-speech-recognition:writeReleaseAarMetadata
+> Task :capacitor-community-text-to-speech:writeReleaseAarMetadata
+> Task :capacitor-cordova-android-plugins:writeReleaseAarMetadata
+> Task :capacitor-local-notifications:writeReleaseAarMetadata
+> Task :capacitor-preferences:writeReleaseAarMetadata
+> Task :app:packageReleaseResources
+> Task :app:checkReleaseAarMetadata
+> Task :app:processReleaseManifestForPackage
+> Task :capacitor-android:compileReleaseLibraryResources
+> Task :capacitor-app:compileReleaseLibraryResources
+> Task :capacitor-community-speech-recognition:compileReleaseLibraryResources
+> Task :capacitor-app:parseReleaseLocalResources
+> Task :capacitor-community-speech-recognition:parseReleaseLocalResources
+> Task :capacitor-android:parseReleaseLocalResources
+> Task :app:parseReleaseLocalResources
+> Task :capacitor-community-text-to-speech:compileReleaseLibraryResources
+> Task :capacitor-community-text-to-speech:parseReleaseLocalResources
+> Task :capacitor-android:generateReleaseRFile
+> Task :capacitor-community-speech-recognition:generateReleaseRFile
+> Task :capacitor-app:generateReleaseRFile
+> Task :capacitor-community-text-to-speech:generateReleaseRFile
+> Task :capacitor-cordova-android-plugins:compileReleaseLibraryResources
+> Task :capacitor-cordova-android-plugins:parseReleaseLocalResources
+> Task :capacitor-local-notifications:compileReleaseLibraryResources
+> Task :capacitor-local-notifications:parseReleaseLocalResources
+> Task :capacitor-preferences:compileReleaseLibraryResources
+> Task :capacitor-cordova-android-plugins:generateReleaseRFile
+> Task :capacitor-preferences:parseReleaseLocalResources
+> Task :capacitor-preferences:generateReleaseRFile
+> Task :capacitor-local-notifications:generateReleaseRFile
+> Task :app:extractReleaseVersionControlInfo
+> Task :capacitor-local-notifications:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :capacitor-android:javaPreCompileRelease
+> Task :capacitor-app:javaPreCompileRelease
+> Task :capacitor-local-notifications:javaPreCompileRelease
+> Task :app:processReleaseResources
+
+> Task :capacitor-android:compileReleaseJavaWithJavac
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :capacitor-preferences:javaPreCompileRelease
+> Task :capacitor-community-text-to-speech:javaPreCompileRelease
+> Task :capacitor-community-speech-recognition:javaPreCompileRelease
+> Task :capacitor-cordova-android-plugins:javaPreCompileRelease
+> Task :capacitor-android:bundleLibCompileToJarRelease
+> Task :capacitor-cordova-android-plugins:compileReleaseJavaWithJavac NO-SOURCE
+> Task :capacitor-android:bundleLibRuntimeToDirRelease
+> Task :app:bundleReleaseResources
+> Task :capacitor-app:compileReleaseJavaWithJavac
+> Task :capacitor-app:bundleLibRuntimeToDirRelease
+> Task :capacitor-preferences:compileReleaseJavaWithJavac
+> Task :capacitor-preferences:bundleLibRuntimeToDirRelease
+
+> Task :capacitor-community-text-to-speech:compileReleaseJavaWithJavac
+Note: /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/node_modules/@capacitor-community/text-to-speech/android/src/main/java/com/getcapacitor/community/tts/TextToSpeech.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /home/runner/work/dil-atolyesi/dil-atolyesi/android-app/node_modules/@capacitor-community/text-to-speech/android/src/main/java/com/getcapacitor/community/tts/TextToSpeech.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :capacitor-community-text-to-speech:bundleLibRuntimeToDirRelease
+> Task :capacitor-community-speech-recognition:compileReleaseJavaWithJavac
+> Task :capacitor-cordova-android-plugins:bundleLibRuntimeToDirRelease
+> Task :capacitor-community-speech-recognition:bundleLibRuntimeToDirRelease
+> Task :app:javaPreCompileRelease
+> Task :capacitor-app:bundleLibCompileToJarRelease
+> Task :capacitor-community-speech-recognition:bundleLibCompileToJarRelease
+> Task :app:checkReleaseDuplicateClasses
+> Task :capacitor-community-text-to-speech:bundleLibCompileToJarRelease
+> Task :capacitor-cordova-android-plugins:bundleLibCompileToJarRelease
+> Task :capacitor-preferences:bundleLibCompileToJarRelease
+> Task :app:desugarReleaseFileDependencies
+> Task :app:mergeReleaseStartupProfile
+> Task :capacitor-local-notifications:compileReleaseKotlin
+> Task :capacitor-local-notifications:compileReleaseJavaWithJavac NO-SOURCE
+> Task :capacitor-local-notifications:bundleLibCompileToJarRelease
+> Task :capacitor-local-notifications:bundleLibRuntimeToDirRelease
+> Task :app:mergeReleaseShaders
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:dexBuilderRelease
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-android:mergeReleaseShaders
+> Task :capacitor-android:compileReleaseShaders NO-SOURCE
+> Task :capacitor-android:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-android:mergeReleaseAssets
+> Task :capacitor-app:mergeReleaseShaders
+> Task :capacitor-app:compileReleaseShaders NO-SOURCE
+> Task :capacitor-app:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-app:mergeReleaseAssets
+> Task :capacitor-community-speech-recognition:mergeReleaseShaders
+> Task :capacitor-community-speech-recognition:compileReleaseShaders NO-SOURCE
+> Task :capacitor-community-speech-recognition:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-community-speech-recognition:mergeReleaseAssets
+> Task :capacitor-community-text-to-speech:mergeReleaseShaders
+> Task :capacitor-community-text-to-speech:compileReleaseShaders NO-SOURCE
+> Task :capacitor-community-text-to-speech:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-community-text-to-speech:mergeReleaseAssets
+> Task :capacitor-cordova-android-plugins:mergeReleaseShaders
+> Task :capacitor-cordova-android-plugins:compileReleaseShaders NO-SOURCE
+> Task :capacitor-cordova-android-plugins:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-cordova-android-plugins:mergeReleaseAssets
+> Task :capacitor-local-notifications:mergeReleaseShaders
+> Task :capacitor-local-notifications:compileReleaseShaders NO-SOURCE
+> Task :capacitor-local-notifications:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-local-notifications:mergeReleaseAssets
+> Task :capacitor-preferences:mergeReleaseShaders
+> Task :capacitor-preferences:compileReleaseShaders NO-SOURCE
+> Task :capacitor-preferences:generateReleaseAssets UP-TO-DATE
+> Task :capacitor-preferences:mergeReleaseAssets
+> Task :app:mergeReleaseAssets
+> Task :capacitor-app:bundleLibRuntimeToJarRelease
+> Task :capacitor-local-notifications:bundleLibRuntimeToJarRelease
+> Task :capacitor-preferences:bundleLibRuntimeToJarRelease
+> Task :capacitor-community-text-to-speech:bundleLibRuntimeToJarRelease
+> Task :capacitor-community-speech-recognition:bundleLibRuntimeToJarRelease
+> Task :capacitor-android:bundleLibRuntimeToJarRelease
+> Task :capacitor-cordova-android-plugins:bundleLibRuntimeToJarRelease
+> Task :app:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-android:processReleaseJavaRes
+> Task :capacitor-app:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-community-speech-recognition:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-community-text-to-speech:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-cordova-android-plugins:processReleaseJavaRes NO-SOURCE
+> Task :capacitor-local-notifications:processReleaseJavaRes
+> Task :capacitor-preferences:processReleaseJavaRes NO-SOURCE
+> Task :app:mergeReleaseJniLibFolders
+> Task :capacitor-android:mergeReleaseJniLibFolders
+> Task :capacitor-android:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-android:copyReleaseJniLibsProjectOnly
+> Task :capacitor-app:mergeReleaseJniLibFolders
+> Task :capacitor-app:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-app:copyReleaseJniLibsProjectOnly
+> Task :capacitor-community-speech-recognition:mergeReleaseJniLibFolders
+> Task :capacitor-community-speech-recognition:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-community-speech-recognition:copyReleaseJniLibsProjectOnly
+> Task :capacitor-community-text-to-speech:mergeReleaseJniLibFolders
+> Task :app:mergeReleaseGlobalSynthetics
+> Task :capacitor-community-text-to-speech:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-community-text-to-speech:copyReleaseJniLibsProjectOnly
+> Task :capacitor-cordova-android-plugins:mergeReleaseJniLibFolders
+> Task :capacitor-cordova-android-plugins:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-cordova-android-plugins:copyReleaseJniLibsProjectOnly
+> Task :capacitor-local-notifications:mergeReleaseJniLibFolders
+> Task :capacitor-local-notifications:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-local-notifications:copyReleaseJniLibsProjectOnly
+> Task :capacitor-preferences:mergeReleaseJniLibFolders
+> Task :capacitor-preferences:mergeReleaseNativeLibs NO-SOURCE
+> Task :capacitor-preferences:copyReleaseJniLibsProjectOnly
+> Task :app:writeReleaseAppMetadata
+> Task :app:mergeReleaseNativeLibs NO-SOURCE
+> Task :app:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-android:prepareReleaseArtProfile
+> Task :capacitor-app:prepareReleaseArtProfile
+> Task :capacitor-community-speech-recognition:prepareReleaseArtProfile
+> Task :capacitor-community-text-to-speech:prepareReleaseArtProfile
+> Task :capacitor-cordova-android-plugins:prepareReleaseArtProfile
+> Task :capacitor-local-notifications:prepareReleaseArtProfile
+> Task :capacitor-preferences:prepareReleaseArtProfile
+> Task :app:mergeReleaseJavaResource
+> Task :app:mergeReleaseArtProfile
+> Task :app:collectReleaseDependencies
+> Task :app:configureReleaseDependencies
+> Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :app:extractProguardFiles
+> Task :capacitor-android:createFullJarRelease
+> Task :capacitor-android:extractProguardFiles
+> Task :app:mergeExtDexRelease
+> Task :capacitor-android:generateReleaseLintModel
+> Task :capacitor-android:prepareLintJarForPublish
+> Task :capacitor-app:createFullJarRelease
+> Task :capacitor-app:extractProguardFiles
+> Task :capacitor-app:generateReleaseLintModel
+> Task :capacitor-app:prepareLintJarForPublish
+> Task :capacitor-community-speech-recognition:createFullJarRelease
+> Task :capacitor-community-speech-recognition:extractProguardFiles
+> Task :capacitor-community-speech-recognition:generateReleaseLintModel
+> Task :capacitor-community-speech-recognition:prepareLintJarForPublish
+> Task :capacitor-community-text-to-speech:createFullJarRelease
+> Task :capacitor-community-text-to-speech:extractProguardFiles
+> Task :capacitor-community-text-to-speech:generateReleaseLintModel
+> Task :capacitor-community-text-to-speech:prepareLintJarForPublish
+> Task :capacitor-cordova-android-plugins:createFullJarRelease
+> Task :capacitor-cordova-android-plugins:extractProguardFiles
+> Task :app:mergeDexRelease
+> Task :capacitor-cordova-android-plugins:generateReleaseLintModel
+> Task :app:buildReleasePreBundle
+> Task :capacitor-cordova-android-plugins:prepareLintJarForPublish
+> Task :capacitor-local-notifications:createFullJarRelease
+> Task :capacitor-local-notifications:extractProguardFiles
+> Task :capacitor-local-notifications:generateReleaseLintModel
+> Task :capacitor-local-notifications:prepareLintJarForPublish
+> Task :capacitor-preferences:createFullJarRelease
+> Task :capacitor-preferences:extractProguardFiles
+> Task :capacitor-preferences:generateReleaseLintModel
+> Task :capacitor-preferences:prepareLintJarForPublish
+> Task :capacitor-app:checkReleaseAarMetadata
+> Task :app:generateReleaseLintVitalReportModel
+> Task :capacitor-app:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-app:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-app:extractDeepLinksForAarRelease
+> Task :app:compileReleaseArtProfile
+> Task :capacitor-app:extractReleaseAnnotations
+> Task :capacitor-app:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-app:mergeReleaseConsumerProguardFiles
+> Task :capacitor-app:mergeReleaseJavaResource
+> Task :capacitor-local-notifications:checkReleaseAarMetadata
+> Task :capacitor-app:syncReleaseLibJars
+> Task :capacitor-app:bundleReleaseLocalLintAar
+> Task :capacitor-local-notifications:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-local-notifications:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-local-notifications:extractDeepLinksForAarRelease
+> Task :capacitor-local-notifications:extractReleaseAnnotations
+> Task :capacitor-local-notifications:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-local-notifications:mergeReleaseConsumerProguardFiles
+> Task :capacitor-local-notifications:mergeReleaseJavaResource
+> Task :capacitor-preferences:checkReleaseAarMetadata
+> Task :capacitor-local-notifications:syncReleaseLibJars
+> Task :capacitor-local-notifications:bundleReleaseLocalLintAar
+> Task :capacitor-preferences:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-preferences:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-preferences:extractDeepLinksForAarRelease
+> Task :capacitor-preferences:extractReleaseAnnotations
+> Task :capacitor-preferences:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-preferences:mergeReleaseConsumerProguardFiles
+> Task :capacitor-community-text-to-speech:checkReleaseAarMetadata
+> Task :capacitor-preferences:mergeReleaseJavaResource
+> Task :capacitor-community-text-to-speech:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-preferences:syncReleaseLibJars
+> Task :capacitor-preferences:bundleReleaseLocalLintAar
+> Task :capacitor-community-text-to-speech:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-community-text-to-speech:extractDeepLinksForAarRelease
+> Task :capacitor-community-text-to-speech:extractReleaseAnnotations
+> Task :capacitor-community-text-to-speech:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-community-text-to-speech:mergeReleaseConsumerProguardFiles
+> Task :capacitor-community-text-to-speech:mergeReleaseJavaResource
+> Task :capacitor-community-speech-recognition:checkReleaseAarMetadata
+> Task :capacitor-community-text-to-speech:syncReleaseLibJars
+> Task :capacitor-community-text-to-speech:bundleReleaseLocalLintAar
+> Task :capacitor-community-speech-recognition:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-community-speech-recognition:extractDeepLinksForAarRelease
+> Task :capacitor-community-speech-recognition:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-community-speech-recognition:extractReleaseAnnotations
+> Task :capacitor-community-speech-recognition:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-community-speech-recognition:mergeReleaseConsumerProguardFiles
+> Task :capacitor-community-speech-recognition:mergeReleaseJavaResource
+> Task :capacitor-android:checkReleaseAarMetadata
+> Task :capacitor-community-speech-recognition:syncReleaseLibJars
+> Task :capacitor-community-speech-recognition:bundleReleaseLocalLintAar
+> Task :capacitor-android:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-android:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-android:extractDeepLinksForAarRelease
+> Task :capacitor-android:extractReleaseAnnotations
+> Task :capacitor-android:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-android:mergeReleaseConsumerProguardFiles
+> Task :capacitor-android:mergeReleaseJavaResource
+> Task :capacitor-cordova-android-plugins:checkReleaseAarMetadata
+> Task :capacitor-android:syncReleaseLibJars
+> Task :capacitor-android:bundleReleaseLocalLintAar
+> Task :capacitor-cordova-android-plugins:stripReleaseDebugSymbols NO-SOURCE
+> Task :capacitor-cordova-android-plugins:copyReleaseJniLibsProjectAndLocalJars
+> Task :capacitor-cordova-android-plugins:extractDeepLinksForAarRelease
+> Task :capacitor-cordova-android-plugins:extractReleaseAnnotations
+> Task :capacitor-cordova-android-plugins:mergeReleaseGeneratedProguardFiles
+> Task :capacitor-cordova-android-plugins:mergeReleaseConsumerProguardFiles
+> Task :capacitor-cordova-android-plugins:mergeReleaseJavaResource
+> Task :capacitor-cordova-android-plugins:syncReleaseLibJars
+> Task :capacitor-cordova-android-plugins:bundleReleaseLocalLintAar
+> Task :capacitor-android:writeReleaseLintModelMetadata
+> Task :capacitor-app:writeReleaseLintModelMetadata
+> Task :capacitor-community-speech-recognition:writeReleaseLintModelMetadata
+> Task :capacitor-community-text-to-speech:writeReleaseLintModelMetadata
+> Task :capacitor-cordova-android-plugins:writeReleaseLintModelMetadata
+> Task :capacitor-local-notifications:writeReleaseLintModelMetadata
+> Task :capacitor-preferences:writeReleaseLintModelMetadata
+> Task :capacitor-android:generateReleaseLintVitalModel
+> Task :capacitor-app:generateReleaseLintVitalModel
+> Task :capacitor-community-speech-recognition:generateReleaseLintVitalModel
+> Task :capacitor-community-text-to-speech:generateReleaseLintVitalModel
+> Task :capacitor-cordova-android-plugins:generateReleaseLintVitalModel
+> Task :capacitor-local-notifications:generateReleaseLintVitalModel
+> Task :capacitor-preferences:generateReleaseLintVitalModel
+> Task :app:parseReleaseIntegrityConfig
+> Task :capacitor-app:lintVitalAnalyzeRelease
+> Task :capacitor-community-speech-recognition:lintVitalAnalyzeRelease
+> Task :capacitor-android:lintVitalAnalyzeRelease
+> Task :capacitor-community-text-to-speech:lintVitalAnalyzeRelease
+> Task :capacitor-cordova-android-plugins:lintVitalAnalyzeRelease
+> Task :capacitor-preferences:lintVitalAnalyzeRelease
+> Task :capacitor-local-notifications:lintVitalAnalyzeRelease
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalRelease
+> Task :app:packageReleaseBundle
+> Task :app:signReleaseBundle
+> Task :app:produceReleaseBundleIdeListingFile
+> Task :app:createReleaseBundleListingFileRedirect
+> Task :app:bundleRelease
+
+[Incubating] Problems report is available at: file:///home/runner/work/dil-atolyesi/dil-atolyesi/android-app/android/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 38s
+300 actionable tasks: 300 executed
+total 3220
+drwxr-xr-x 2 runner runner    4096 Dec 12 19:23 .
+drwxr-xr-x 3 runner runner    4096 Dec 12 19:23 ..
+-rw-r--r-- 1 runner runner 3285131 Dec 12 19:23 app-release.aab
