@@ -1,10 +1,11 @@
 {
- "v": "2026.12.07-2",
+ "v": "2026.12.12-1",
  "notes": [
-  "🎮 Oyundan sekmeyle çıkınca \"Kelime yarışı\" ve \"Günün oyunu\" arka planda devam edip seni oyuna geri çekebiliyordu; düzeltildi. 4-3-2 konuşma alıştırması da çıkınca mikrofonu kapatıyor.",
-  "📝 Denemeler › İngilizce testleri'ndeki seviye çipleri (A1…C2) bazen hiçbir şey yapmıyordu; düzeltildi.",
-  "📱 Küçük ekranlı telefonlarda çok büyük yazı seçiliyken bazı sayfalar ekrandan taşıyordu; düzeltildi.",
-  "📖 Okuma sorularında yanlışta metinden ilgili cümle, koyu temada daha okunaklı rozetler (önceki güncellemeden).",
-  "✅ İlerlemen, puanların ve serin aynen duruyor."
+  "🏙️ YENİ: İngilizce Şehrim! Çalıştıkça altın kazan, arsalara bina kur, şehrini köyden metropole büyüt. Bugün sayfasındaki şehir kartına dokun.",
+  "🔓 Büyük binalar öğrendikçe açılır: Library 150 kelime, School A2, Stadium 30 günlük seri, Airport C1…",
+  "🔊 Her binanın İngilizce adı ve örnek cümlesi var; dokun, dinle.",
+  "👥 Gruptaki arkadaşların şehrini Arkadaşlar sekmesinde görebilirsin; en kalabalık şehir 👑 taç alır.",
+  "🌙 Akşamları şehrinde ışıklar yanar.",
+  "✅ İlerlemen, puanların ve serin aynen duruyor; geçmiş çalışmaların da altın olarak hesabına geçti."
  ]
 }
