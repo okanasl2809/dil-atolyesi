@@ -1,10 +1,8 @@
 {
- "v": "2026.12.12-8",
+ "v": "2026.12.12-9",
  "notes": [
-  "📱 Play Store uygulamasında giriş kodu kaldırıldı: uygulamayı kuran herkes doğrudan kullanabilir (web sürümünde kod aynen duruyor).",
-  "🎙️ Play uygulamasında konuşma alıştırmaları açıldı: \"Sesli söyle\", \"Kendin söyle\" ve 4-3-2 akıcılık artık Android'in kendi konuşma tanımasıyla çalışır (yeni uygulama sürümüyle).",
-  "📖 Kitap ve hikâyelerdeki 300 okuma sorusunun hepsinde artık \"neden doğru\" açıklaması var; 45 soruya elle açıklama yazıldı.",
-  "🐞 Hakkında › Bize yaz › Hata raporu gönder: bir sorun yaşarsan son teknik hatalar, kişisel bilgi olmadan e-posta taslağına eklenir; göndermeden önce görürsün.",
+  "😛 Yeni simge: Dilo! Dilini çıkaran sevimli konuşma balonu (\"dil\" hem lisan hem ağızdaki dil). Üst çubukta, açılış ekranında, ana ekran simgesinde ve Play uygulamasında.",
+  "🌅 Açılış ekranı yeni marka rengiyle sarı.",
   "✅ İlerlemen, puanların, serin ve şehrin aynen duruyor."
  ]
 }
