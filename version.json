@@ -1,9 +1,10 @@
 {
- "v": "2026.12.12-5",
+ "v": "2026.12.12-6",
  "notes": [
-  "🎨 Yeni görünüm: alt menü artık tam genişlikte, yüzen ve yuvarlak köşeli; seçili sekme renkli olarak öne çıkıyor.",
-  "📱 Kartlar, düğmeler ve bölüm seçiciler (Dersler · Pratik · Kütüphane gibi) modern mobil uygulama tarzında yenilendi; açık ve koyu temada.",
-  "🏙️ İngilizce Şehrim: gün ışığı, gerçek hava durumu, aydınlatılmış Türk bayrağı (önceki güncellemeden) aynen devam ediyor.",
+  "🔍 Üstteki Ara düğmesi artık kelimelerin yanında uygulamadaki bölümleri de bulur: deneme, şehir, yedek, ses, plan… yazman yeterli. Boşken hızlı erişim düğmeleri çıkar.",
+  "🧪 Mini denemede ve YÖKDİL denemesinde aynı okuma sorusunun iki kez gelmesi düzeltildi; kısa denemelerde puan yerine yüzde gösterildiği açıkça yazıyor.",
+  "⚖️ KVKK, Gizlilik ve Kullanım Koşulları güncellendi: iletişim e-postası (destekdilatolyesi@gmail.com), yurt dışına aktarım, saklama süreleri tablosu, çerezler ve yerel depolama, adım adım veri silme, Kurul'a şikâyet hakkı.",
+  "📖 Birkaç kelimenin yazımı ve anlamı düzeltildi (unscathed, pint, transit…). Sesli okuma uyarısı daha kısa görünür ve dokununca kapanır.",
   "✅ İlerlemen, puanların, serin ve şehrin aynen duruyor."
  ]
 }
