@@ -1,10 +1,8 @@
 {
- "v": "2026.12.12-6",
+ "v": "2026.12.12-7",
  "notes": [
-  "🔍 Üstteki Ara düğmesi artık kelimelerin yanında uygulamadaki bölümleri de bulur: deneme, şehir, yedek, ses, plan… yazman yeterli. Boşken hızlı erişim düğmeleri çıkar.",
-  "🧪 Mini denemede ve YÖKDİL denemesinde aynı okuma sorusunun iki kez gelmesi düzeltildi; kısa denemelerde puan yerine yüzde gösterildiği açıkça yazıyor.",
-  "⚖️ KVKK, Gizlilik ve Kullanım Koşulları güncellendi: iletişim e-postası (destekdilatolyesi@gmail.com), yurt dışına aktarım, saklama süreleri tablosu, çerezler ve yerel depolama, adım adım veri silme, Kurul'a şikâyet hakkı.",
-  "📖 Birkaç kelimenin yazımı ve anlamı düzeltildi (unscathed, pint, transit…). Sesli okuma uyarısı daha kısa görünür ve dokununca kapanır.",
+  "📱 Dar ekranlı telefonlarda üst çubukta uygulama adının kesilmesi düzeltildi (logo görünür, puanlar sığar).",
+  "🔍 Ara ekranında uygulama bölümleri artık kelime kartının üstünde çıkıyor; aradığın bölüme tek dokunuşla gidersin.",
   "✅ İlerlemen, puanların, serin ve şehrin aynen duruyor."
  ]
 }
