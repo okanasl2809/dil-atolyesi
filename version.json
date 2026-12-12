@@ -1,8 +1,10 @@
 {
- "v": "2026.12.12-7",
+ "v": "2026.12.12-8",
  "notes": [
-  "📱 Dar ekranlı telefonlarda üst çubukta uygulama adının kesilmesi düzeltildi (logo görünür, puanlar sığar).",
-  "🔍 Ara ekranında uygulama bölümleri artık kelime kartının üstünde çıkıyor; aradığın bölüme tek dokunuşla gidersin.",
+  "📱 Play Store uygulamasında giriş kodu kaldırıldı: uygulamayı kuran herkes doğrudan kullanabilir (web sürümünde kod aynen duruyor).",
+  "🎙️ Play uygulamasında konuşma alıştırmaları açıldı: \"Sesli söyle\", \"Kendin söyle\" ve 4-3-2 akıcılık artık Android'in kendi konuşma tanımasıyla çalışır (yeni uygulama sürümüyle).",
+  "📖 Kitap ve hikâyelerdeki 300 okuma sorusunun hepsinde artık \"neden doğru\" açıklaması var; 45 soruya elle açıklama yazıldı.",
+  "🐞 Hakkında › Bize yaz › Hata raporu gönder: bir sorun yaşarsan son teknik hatalar, kişisel bilgi olmadan e-posta taslağına eklenir; göndermeden önce görürsün.",
   "✅ İlerlemen, puanların, serin ve şehrin aynen duruyor."
  ]
 }
