@@ -1,9 +1,10 @@
 {
- "v": "2026.12.12-11",
+ "v": "2026.12.12-12",
  "notes": [
   "🏗️ İngilizce Şehrim'e 20 yeni bina: fırın, apartman, eczane, karakol, itfaiye, postane, banka, fabrika, otel, alışveriş merkezi, anaokulu, lise, sinema, müze, rüzgâr türbini, otogar, gökdelen, araştırma merkezi, TV kulesi ve hayvanat bahçesi.",
   "🔓 Binalar artık şehir oyunlarındaki gibi sırayla açılıyor: şehir seviyesi, nüfus, dil seviyen ve önce kurman gereken binalar (ör. üniversite için lise ve kütüphane). Büyük yapılar şehirde tek.",
   "🌧️ Yağmur ve kar yeniden yapıldı: damlalar akıyor, yerde halkalar oluşuyor, şehir artık kararmıyor. Türbinler, dönme dolap, fabrika dumanı ve uçak da hareketli.",
+  "ℹ️ Hakkında › Gizlilik: ilerlemenin nerede saklandığı (telefon, Play, Claude linki) daha açık yazıldı.",
   "✅ Kurduğun binalar, altının ve ilerlemen aynen duruyor."
  ]
 }
