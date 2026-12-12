@@ -1,11 +1,10 @@
 {
- "v": "2026.12.12-2",
+ "v": "2026.12.12-3",
  "notes": [
-  "🛡️ İlerlemen artık OTOMATİK ve şifreli olarak buluta yedekleniyor. Tarayıcı kayıtları silinse bile uygulamayı açınca puanın, serin, şehrin geri geliyor. Bugün'deki kurtarma kodunu kendine mesaj olarak gönder.",
-  "🏙️ Şehrin artık İngilizcenle büyüyor: Gelişim Puanı (kelimeler, üniteler, testlerdeki doğruların, deneme puanların, serin) şehir seviyeni belirliyor. 30 seviye, köyden dünya şehrine.",
-  "🇹🇷 Her şehrin meydanında Türk bayrağı dalgalanıyor.",
-  "✨ Yeni şehir görünümü: ada, göl, kaldırımlar, sokak lambaları, gölgeler; seviye atladıkça yaya geçitleri, çiçekler, tekne, balon, havai fişek.",
-  "📤 Şehrini resim olarak paylaşabilirsin.",
-  "✅ Puanların, serin, şehrin ve altınların aynen duruyor; yeni altın kaynakları geçmişe dönük eklendi."
+  "🔊 Ses düzeltmesi: yeni kelime kartının ön yüzüne de 🔊 düğmesi geldi; kelimeyi istediğin kadar dinleyebilirsin.",
+  "📱 Play Store uygulamasında sesler Android'in kendi metin okumasıyla çalışacak (uygulamada tarayıcı sesi yoktu).",
+  "🚗 Şehirde arabalar artık meydandaki fıskiyenin içinden geçmiyor, etrafından dönüyor.",
+  "🛡️ Otomatik şifreli yedek, şehir seviye sistemi ve Türk bayrağı (önceki güncellemeden) aynen devam ediyor.",
+  "✅ İlerlemen, puanların, serin ve şehrin aynen duruyor."
  ]
 }
