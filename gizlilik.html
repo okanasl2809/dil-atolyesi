@@ -40,7 +40,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
 <li>Verilerini uygulamadan istediğin an indirebilir ya da kalıcı olarak silebilirsin.</li>
 </ul></div>
 
-<nav class="toc" aria-label="İçindekiler"><a href="#s1">Veri sorumlusu</a><a href="#s2">Veriler</a><a href="#s3">Amaç</a><a href="#s4">Hukuki sebep</a><a href="#s5">Paylaşım</a><a href="#s5a">Arkadaşlar</a><a href="#s5b">Bulut yedeği</a><a href="#s5c">Erişim kodu</a><a href="#s6">Saklama ve silme</a><a href="#s7">İzinler</a><a href="#s8">Güvenlik</a><a href="#s9">Çocuklar</a><a href="#s10">Hakların</a><a href="#s11">İletişim</a></nav>
+<nav class="toc" aria-label="İçindekiler"><a href="#s1">Veri sorumlusu</a><a href="#s2">Veriler</a><a href="#s3">Amaç</a><a href="#s4">Hukuki sebep</a><a href="#s5">Paylaşım</a><a href="#s5a">Arkadaşlar</a><a href="#s5b">Bulut yedeği</a><a href="#s5c">Erişim kodu</a><a href="#s5d">Şehrin havası</a><a href="#s6">Saklama ve silme</a><a href="#s7">İzinler</a><a href="#s8">Güvenlik</a><a href="#s9">Çocuklar</a><a href="#s10">Hakların</a><a href="#s11">İletişim</a></nav>
 
 <section id="s1"><h2><span>1.</span> Veri sorumlusu</h2>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu, Dil Atölyesi uygulamasının geliştiricisi <b>Okan Asl</b>'dır.</p></section>
@@ -80,6 +80,9 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
 <section id="s5c"><h2><span>5c.</span> Erişim kodu</h2>
 <p>Uygulamaya girmek için uygulama sahibinin verdiği bir kod gerekir. Sana <b>kişiye özel</b> bir kod verildiyse, bu kodun <b>en son ne zaman kullanıldığı</b> ve <b>kaç gün kullanıldığı</b> bilgisi Google Firebase'de (AB) tutulur ve yalnızca uygulama sahibi görür; kodun kime verildiğini o bilir. Bu bilgi, erişimi yönetmek (kod vermek ya da kapatmak) için kullanılır. Ortak kod kullanıyorsan bu bilgi oluşmaz. Başka hiçbir kullanım verisi toplanmaz.</p></section>
 
+<section id="s5d"><h2><span>5d.</span> Şehrin havası (isteğe bağlı)</h2>
+<p>İngilizce Şehrim'de bir yer seçersen, şehrin o yerin gerçek havasına ve gün ışığına göre görünmesi için seçtiğin yerin <b>yaklaşık koordinatı</b> (iki ondalık basamak) <b>Open-Meteo</b> hava servisine (open-meteo.com) gönderilir. Adın, kaydın, ilerlemen ya da başka bir bilgin gönderilmez. Seçtiğin yer yalnızca kendi kaydında durur. Web sürümünde "Konumumu kullan"a basarsan tarayıcın izin ister; konum yine yuvarlanır. Play uygulaması cihaz konumunu kullanmaz, yeri listeden ya da aramayla seçersin. Şehrin sayfasındaki 🌦️ düğmesinden istediğin an kapatabilirsin.</p></section>
+
 <section id="s6"><h2><span>6.</span> Ne kadar saklanır, nasıl silinir?</h2>
 <p>Sen silene kadar. Silmek için uygulamada <b>Ben › Hakkında › Verilerin › Kaydımı kalıcı olarak sil</b>'e dokun ve onay için SİL yaz. Bu işlem o kişiye ait tüm ilerlemeyi ve günlük yedeği cihazdan siler. Uygulamayı kaldırmak da tüm verileri siler. Telefonunun İndirilenler klasörüne kaydedilmiş yedek dosyaları varsa onları da dosya yöneticisinden silebilirsin.</p>
 <p>Verilerinin bir kopyasını almak için: <b>Ben › Hakkında › Verilerimi indir</b>.</p></section>
@@ -106,6 +109,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
 <div><span>Data collected</span><b>None by default</b></div>
 <div><span>Optional "Friends" groups</span><b>Nickname &amp; points (Firebase, EU)</b></div>
 <div><span>Automatic cloud backup</span><b>End-to-end encrypted (Firebase, EU), can be switched off</b></div>
+<div><span>Optional city weather</span><b>Approximate coordinates of a place you choose are sent to Open-Meteo; nothing else</b></div>
 <div><span>Data shared with third parties</span><b>None</b></div>
 <div><span>Ads, analytics, tracking</span><b>None</b></div>
 <div><span>Account required</span><b>No</b></div>
