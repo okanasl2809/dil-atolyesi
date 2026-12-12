@@ -1,8 +1,9 @@
 {
- "v": "2026.12.12-10",
+ "v": "2026.12.12-11",
  "notes": [
-  "🎨 Yeni, daha olgun marka: Dilo artık çivit zemin üzerinde sade bir konuşma balonu; sarı ve yanaklar gitti.",
-  "💜 Uygulamanın ana rengi çivit, vurgu rengi mercan oldu; başlık altı çizgileri de yeni renkte. Eski mavi, Ayarlar › Görünüm'de \"Mavi\" seçeneği olarak duruyor.",
-  "✅ İlerlemen, puanların, serin ve şehrin aynen duruyor."
+  "🏗️ İngilizce Şehrim'e 20 yeni bina: fırın, apartman, eczane, karakol, itfaiye, postane, banka, fabrika, otel, alışveriş merkezi, anaokulu, lise, sinema, müze, rüzgâr türbini, otogar, gökdelen, araştırma merkezi, TV kulesi ve hayvanat bahçesi.",
+  "🔓 Binalar artık şehir oyunlarındaki gibi sırayla açılıyor: şehir seviyesi, nüfus, dil seviyen ve önce kurman gereken binalar (ör. üniversite için lise ve kütüphane). Büyük yapılar şehirde tek.",
+  "🌧️ Yağmur ve kar yeniden yapıldı: damlalar akıyor, yerde halkalar oluşuyor, şehir artık kararmıyor. Türbinler, dönme dolap, fabrika dumanı ve uçak da hareketli.",
+  "✅ Kurduğun binalar, altının ve ilerlemen aynen duruyor."
  ]
 }
