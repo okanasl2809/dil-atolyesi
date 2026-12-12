@@ -35,7 +35,7 @@ jobs:
           exec > >(tee build.log) 2>&1
           npm install --no-audit --no-fund
           npx cap add android
-          npx capacitor-assets generate --android --iconBackgroundColor '#FFD23F' --iconBackgroundColorDark '#FFD23F' --splashBackgroundColor '#FFD23F' --splashBackgroundColorDark '#1E1B4B'
+          npx capacitor-assets generate --android --iconBackgroundColor '#3730A3' --iconBackgroundColorDark '#3730A3' --splashBackgroundColor '#3730A3' --splashBackgroundColorDark '#1E1B4B'
           cp res/drawable/ic_stat_notify.xml android/app/src/main/res/drawable/
           python3 - <<'PY'
           import re
