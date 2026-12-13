@@ -1,11 +1,8 @@
 {
- "v": "2026.12.13-2",
+ "v": "2026.12.13-3",
  "notes": [
-  "🏠 Bugün ekranı sadeleşti: önce günün dersi, sonra günün görevi, çalışma planı, şehrin ve arkadaşların. İpuçları en altta tek bölümde.",
-  "🎯 Günün şehir görevi: belirlenen puanı topla, şehrin için altın kazan.",
-  "🗣️ Sesli söyle artık telaffuz puanı veriyor, anlaşılmayan kelimeleri renkle gösteriyor, 3 deneme hakkı var; zorlandığın kelimeler Gelişim'de.",
-  "🏙️ Şehir: meydan çiçekli bir park oldu, boş arsalar çimenli, binaların altında kaldırım; bina kurulurken yükselerek çıkıyor; 📋 liste görünümü eklendi.",
-  "🏅 Rozet bildirimleri artık üstte küçük bir şerit; dokununca rozetlerine gider.",
+  "🔒 Kopyalamaya karşı koruma: uygulama artık yalnızca resmî adresinde açılır; başka bir siteye kopyalanırsa çalışmaz.",
+  "🎨 Kelime oyunlarındaki “Günün oyunu” kartı açık temada görünmüyordu, düzeltildi.",
   "✅ İlerlemen, altının ve binaların aynen duruyor."
  ]
 }
