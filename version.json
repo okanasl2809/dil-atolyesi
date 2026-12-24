@@ -1,10 +1,11 @@
 {
- "v": "2026.12.24-2",
+ "v": "2026.12.24-3",
  "notes": [
-  "🔊 Seslendirme düzeltildi: her yerde en iyi İngilizce ses seçiliyor; robotik ya da şaka sesler artık hiç kullanılmıyor.",
-  "📱 Telefonda İngilizce ses yüklü değilse kelimeler Türkçe sesle yanlış okunmuyor; ekrana “İngilizce sesi yükle” düğmesi geliyor.",
-  "🗣️ Okunuşlar düzeltildi: “now” artık “nau”, “about” “ı-BAUT”; read, live, wound, perfect, record gibi 41 kelime anlamına uygun okunuyor.",
-  "🧹 “color/colour”, “sb/sth” gibi yazımlar ve Türkçe açıklamalar artık sesli okunmuyor.",
+  "🗣️ Okunuşu olmayan 196 kelimenin okunuşu eklendi; artık uygulamadaki bütün kelimelerin okunuşu var.",
+  "📖 Anlamına göre okunuşu değişen 88 kelimede ikisi birden yazıyor: close → klouz (kapatmak), klous (yakın).",
+  "🪶 of, to, for, and, can gibi kelimelerin cümle içindeki vurgusuz okunuşu ve kalıplarda vurgu eklendi: a lot of → ı LAT av, give up → giv AP.",
+  "🔧 40'tan fazla okunuş düzeltildi (forbidden, sometimes, subject, essay, decade…), heceleme iyileşti (kım-PYUU-tır, BES-kıt).",
+  "👅 Türkler için telaffuz bölümüne 13 yeni konu eklendi: okunuş yazısı nasıl okunur, -s ekinin üç okunuşu, ı sesi, zayıf okunuşlar, eklere göre vurgu ve daha fazlası.",
   "✅ İlerlemen, puanların ve şehrin aynen duruyor."
  ]
 }
