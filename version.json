@@ -1,11 +1,9 @@
 {
- "v": "2026.12.24-3",
+ "v": "2026.12.24-4",
  "notes": [
-  "🗣️ Okunuşu olmayan 196 kelimenin okunuşu eklendi; artık uygulamadaki bütün kelimelerin okunuşu var.",
-  "📖 Anlamına göre okunuşu değişen 88 kelimede ikisi birden yazıyor: close → klouz (kapatmak), klous (yakın).",
-  "🪶 of, to, for, and, can gibi kelimelerin cümle içindeki vurgusuz okunuşu ve kalıplarda vurgu eklendi: a lot of → ı LAT av, give up → giv AP.",
-  "🔧 40'tan fazla okunuş düzeltildi (forbidden, sometimes, subject, essay, decade…), heceleme iyileşti (kım-PYUU-tır, BES-kıt).",
-  "👅 Türkler için telaffuz bölümüne 13 yeni konu eklendi: okunuş yazısı nasıl okunur, -s ekinin üç okunuşu, ı sesi, zayıf okunuşlar, eklere göre vurgu ve daha fazlası.",
+  "❓ Kelime kartındaki okunuş \"?\" düğmesi artık dersi kapatmıyor: okunuş anahtarı kartın üstünde açılır, \"Kapat\" ile aynı kelimeye dönersin.",
+  "🔤 Okunuşlar satır sonunda bölünmüyor (bı-NE-nı tek parça kalır).",
+  "🗣️ Önceki sürümdeki okunuş yenilikleri: bütün kelimelerin okunuşu, anlamına göre çift okunuş, zayıf okunuşlar ve 13 yeni telaffuz konusu.",
   "✅ İlerlemen, puanların ve şehrin aynen duruyor."
  ]
 }
