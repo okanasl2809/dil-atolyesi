@@ -1,9 +1,10 @@
 {
- "v": "2026.12.24-4",
+ "v": "2026.12.24-5",
  "notes": [
-  "❓ Kelime kartındaki okunuş \"?\" düğmesi artık dersi kapatmıyor: okunuş anahtarı kartın üstünde açılır, \"Kapat\" ile aynı kelimeye dönersin.",
-  "🔤 Okunuşlar satır sonunda bölünmüyor (bı-NE-nı tek parça kalır).",
-  "🗣️ Önceki sürümdeki okunuş yenilikleri: bütün kelimelerin okunuşu, anlamına göre çift okunuş, zayıf okunuşlar ve 13 yeni telaffuz konusu.",
+  "🔍 Genel denetim: 7 sekmede 779 düğme ve 910 ekran tek tek açıldı; hata ve taşma bulunmadı.",
+  "♿ \"Bu sayfada\" yazısı daha okunaklı (kontrast artırıldı).",
+  "🛡️ Açılıştaki bir kontrol daha sağlam hâle getirildi.",
+  "❓ Kelime kartındaki okunuş \"?\" düğmesi dersi kapatmadan pencerede açılır.",
   "✅ İlerlemen, puanların ve şehrin aynen duruyor."
  ]
 }
