@@ -1,8 +1,10 @@
 {
- "v": "2026.12.13-3",
+ "v": "2026.12.24-1",
  "notes": [
-  "🔒 Kopyalamaya karşı koruma: uygulama artık yalnızca resmî adresinde açılır; başka bir siteye kopyalanırsa çalışmaz.",
-  "🎨 Kelime oyunlarındaki “Günün oyunu” kartı açık temada görünmüyordu, düzeltildi.",
-  "✅ İlerlemen, altının ve binaların aynen duruyor."
+  "🛡️ Arkadaşlar daha güvenli: grubu kuran kişi yeni üye alımını kapatabilir, rahatsız eden birini çıkarıp engelleyebilir.",
+  "🔇 Rahatsız eden birini sessize alabilir ya da bize bildirebilirsin; uygunsuz takma adlar artık kabul edilmiyor.",
+  "👁️ Arkadaşlar › Gizlilik ve güvenlik: çalıştığın günleri ve şehrini gruptan gizleyebilirsin.",
+  "🗑️ Kaydını silince buluttaki yedeğin ve grup kaydın da sunucudan silinir; gizlilik metinleri güncellendi.",
+  "✅ İlerlemen, puanların ve şehrin aynen duruyor."
  ]
 }
