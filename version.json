@@ -1,10 +1,9 @@
 {
- "v": "2026.12.24-5",
+ "v": "2026.12.26-1",
  "notes": [
-  "🔍 Genel denetim: 7 sekmede 779 düğme ve 910 ekran tek tek açıldı; hata ve taşma bulunmadı.",
-  "♿ \"Bu sayfada\" yazısı daha okunaklı (kontrast artırıldı).",
-  "🛡️ Açılıştaki bir kontrol daha sağlam hâle getirildi.",
-  "❓ Kelime kartındaki okunuş \"?\" düğmesi dersi kapatmadan pencerede açılır.",
+  "🧪 Test kullanıcısı kayıt sayfası eklendi: kişiler Gmail adreslerini test.html sayfasından kendileri bırakır.",
+  "🔐 Uygulama sahibi sayfasına \"Test kullanıcıları\" kartı eklendi: kayıtları gör, tek dokunuşla Play için kopyala, gerekirse sil.",
+  "🔒 Gizlilik politikasına test kaydı bölümü eklendi.",
   "✅ İlerlemen, puanların ve şehrin aynen duruyor."
  ]
 }

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dil Atölyesi · Test kullanıcısı ol</title>
+<meta name="description" content="Dil Atölyesi Android uygulamasının kapalı testine katılmak için Gmail adresini bırak.">
+<meta name="theme-color" content="#3730A3">
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF1F7;--card:#fff;--ink:#1B2A4A;--muted:#5B6780;--line:#D8DEEA;--pri:#2747C9;--prifg:#fff;--soft:#E4E9F4;--ok:#1E8A6E;--okbg:#E3F4EE;--bad:#C8392F;--badbg:#FBE9E7}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1630;--card:#16203F;--ink:#E7ECF7;--muted:#9AA6C2;--line:#2A375E;--pri:#7C9BFF;--prifg:#0E1630;--soft:#1E2A50;--ok:#4CC9A0;--okbg:#143A33;--bad:#FF8A7E;--badbg:#3D1E1E}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:0 auto;padding:20px 18px 40px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.brand img{width:36px;height:36px;border-radius:10px}
+h1{font-family:"Bricolage Grotesque",Figtree,sans-serif;font-weight:800;font-size:1.9rem;line-height:1.15;margin:18px 0 6px}
+h2{font-family:"Bricolage Grotesque",Figtree,sans-serif;font-weight:600;font-size:1.15rem;margin:0 0 8px}
+p{margin:0 0 10px}.muted{color:var(--muted)}.small{font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:14px}
+label{display:block;font-weight:600;margin:12px 0 6px}
+input[type=text],input[type=email]{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+input:focus{outline:3px solid color-mix(in srgb,var(--pri) 35%,transparent);border-color:var(--pri)}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-weight:500}
+.chk input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--pri)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 1rem Figtree,sans-serif;border:0;border-radius:14px;padding:12px 18px;min-height:48px;cursor:pointer;background:var(--soft);color:var(--ink)}
+.btn.pri{background:var(--pri);color:var(--prifg);width:100%;margin-top:16px}
+.btn[disabled]{opacity:.6;cursor:wait}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.row .btn{flex:1}
+.msg{border-radius:12px;padding:10px 12px;margin-top:12px;font-weight:500}
+.msg.ok{background:var(--okbg);color:var(--ok)}.msg.bad{background:var(--badbg);color:var(--bad)}
+ol{margin:6px 0 0;padding-left:22px}li{margin:4px 0}
+a{color:var(--pri)}
+.done b{word-break:break-all}
+footer{margin-top:22px;text-align:center}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+ <div class="brand"><img src="icon-192.png" alt="">Dil Atölyesi</div>
+ <h1>Test kullanıcısı ol</h1>
+ <p class="muted">Dil Atölyesi: YDS ve İngilizce uygulamasının Android sürümü Google Play'de yayınlanmadan önce kapalı testten geçiyor. Test grubuna katılmak için Google Play'de kullandığın Gmail adresini bırak.</p>
+
+ <section class="card" id="formCard">
+  <h2>📝 Kayıt</h2>
+  <form id="f" novalidate>
+   <label for="n">Adın <span class="muted small">(isteğe bağlı)</span></label>
+   <input id="n" type="text" maxlength="40" autocomplete="name" placeholder="ör. Ayşe">
+   <label for="e">Gmail adresin</label>
+   <input id="e" type="email" maxlength="80" autocomplete="email" inputmode="email" placeholder="ornek@gmail.com" required aria-describedby="eh">
+   <p id="eh" class="muted small" style="margin-top:6px">Telefonundaki Google Play'de açık olan hesabın adresi olmalı; yoksa davet çalışmaz.</p>
+   <label class="chk"><input id="ok" type="checkbox"><span>Adresimin yalnızca bu test davetini göndermek için kullanılmasını kabul ediyorum.</span></label>
+   <button class="btn pri" id="sb" type="submit">Kaydımı gönder</button>
+   <div id="m" class="msg" role="status" aria-live="polite" hidden></div>
+  </form>
+ </section>
+
+ <section class="card done" id="doneCard" hidden>
+  <h2>✅ Kaydın alındı</h2>
+  <p>Kayıtlı adres: <b id="dE"></b></p>
+  <p class="muted small" id="dN"></p>
+  <div class="row"><button class="btn" id="chg" type="button">✏️ Adresi değiştir</button><button class="btn" id="del" type="button">🗑️ Kaydımı sil</button></div>
+  <div id="m2" class="msg" role="status" aria-live="polite" hidden></div>
+ </section>
+
+ <section class="card">
+  <h2>📱 Sonra ne olacak?</h2>
+  <ol>
+   <li>Okan seni test listesine ekler ve sana bir <b>katılım bağlantısı</b> gönderir.</li>
+   <li>Bağlantıyı telefonunda, <b>aynı Gmail hesabıyla</b> aç ve “Test kullanıcısı ol”a dokun.</li>
+   <li>Aynı sayfadaki bağlantıdan uygulamayı <b>Google Play'den kur</b>.</li>
+   <li>Uygulamayı <b>en az 14 gün silme</b> ve ara ara kullan. Google, yayına izin vermek için bunu istiyor.</li>
+   <li>Bir sorun ya da önerin olursa uygulamada Defter › Hakkında › “Görüş, öneri ya da soru”dan yaz.</li>
+  </ol>
+ </section>
+
+ <section class="card">
+  <h2>🔒 Adresin ne olacak?</h2>
+  <p class="small">Adresin ve (yazdıysan) adın Google Firebase'de (AB) saklanır. Bunları yalnızca uygulama sahibi görebilir; tek amacı seni Google Play test listesine eklemektir. Başkasıyla paylaşılmaz, reklam için kullanılmaz. Test bitince silinir; istersen şimdi bu sayfadan kendin silebilirsin. Ayrıntılar: <a href="gizlilik.html#test">Gizlilik Politikası</a>.</p>
+ </section>
+
+ <footer class="muted small">Soru için: <a href="mailto:destekdilatolyesi@gmail.com">destekdilatolyesi@gmail.com</a></footer>
+</main>
+<script>
+(()=>{
+const FBK="AIzaSyC7Z34Njn3XdK5sQfcPGQTnnRnf2rQwHQ0",FSU="https://firestore.googleapis.com/v1/projects/dilatolyesi-1eb45/databases/(default)/documents";
+const LK="dt-test-kayit";const $=id=>document.getElementById(id);
+let S={};try{S=JSON.parse(localStorage.getItem(LK)||"{}")||{}}catch(e){S={}}
+const save=()=>{try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){}};
+async function jf(u,o){const r=await fetch(u,o);if(!r.ok){const e=new Error("http "+r.status);e.code=r.status;throw e}return r.status===204?null:r.json()}
+async function token(){
+ if(S.it&&S.exp>Date.now()+60000)return S.it;
+ if(S.rt){try{const j=await jf("https://securetoken.googleapis.com/v1/token?key="+FBK,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"grant_type=refresh_token&refresh_token="+encodeURIComponent(S.rt)});
+  Object.assign(S,{uid:j.user_id,rt:j.refresh_token,it:j.id_token,exp:Date.now()+(+j.expires_in||3600)*1000});save();return S.it}catch(e){if(!e.code||e.code>=500)throw e}}
+ const j=await jf("https://identitytoolkit.googleapis.com/v1/accounts:signUp?key="+FBK,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({returnSecureToken:true})});
+ Object.assign(S,{uid:j.localId,rt:j.refreshToken,it:j.idToken,exp:Date.now()+(+j.expiresIn||3600)*1000});save();return S.it}
+async function fs(path,opt={}){const t=await token();return jf(FSU+"/"+path,{...opt,headers:{"Authorization":"Bearer "+t,"Content-Type":"application/json"}})}
+const msg=(el,t,ok)=>{el.textContent=t;el.className="msg "+(ok?"ok":"bad");el.hidden=!t};
+const errT=e=>!navigator.onLine||!e.code?"İnternet bağlantısı yok gibi görünüyor. Bağlanıp tekrar dene.":e.code===403?"Kayıt reddedildi. Adresi kontrol edip tekrar dene.":"Bir sorun oldu ("+e.code+"). Biraz sonra tekrar dene.";
+const RE=/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i;
+function show(){const reg=!!S.e;$("formCard").hidden=reg;$("doneCard").hidden=!reg;if(reg){$("dE").textContent=S.e;$("dN").textContent=S.n?("Ad: "+S.n):"";}}
+$("f").addEventListener("submit",async ev=>{ev.preventDefault();const m=$("m");
+ const e=$("e").value.trim().toLowerCase(),n=$("n").value.trim().slice(0,40);
+ if(!RE.test(e)||e.length>80){msg(m,"Geçerli bir e-posta adresi yaz (ör. ornek@gmail.com).");$("e").focus();return}
+ if(!$("ok").checked){msg(m,"Devam etmek için onay kutusunu işaretle.");$("ok").focus();return}
+ const b=$("sb");b.disabled=true;b.textContent="Gönderiliyor…";
+ try{await token();await fs("testers/"+S.uid,{method:"PATCH",body:JSON.stringify({fields:{e:{stringValue:e},n:{stringValue:n},at:{integerValue:String(Date.now())}}})});
+  S.e=e;S.n=n;save();msg(m,"",true);show();msg($("m2"),"Teşekkürler! Kaydın alındı.",true);
+ }catch(err){msg(m,errT(err))}finally{b.disabled=false;b.textContent="Kaydımı gönder"}});
+$("chg").onclick=()=>{$("e").value=S.e||"";$("n").value=S.n||"";$("ok").checked=true;$("formCard").hidden=false;$("doneCard").hidden=true;$("e").focus()};
+$("del").onclick=async()=>{if(!confirm("Kaydın silinsin mi? Test listesine eklenmeden önce silersen davet gelmez."))return;const m=$("m2");
+ try{await fs("testers/"+S.uid,{method:"DELETE"});delete S.e;delete S.n;save();$("e").value="";$("n").value="";$("ok").checked=false;show();msg($("m"),"Kaydın silindi.",true)}catch(err){msg(m,errT(err))}};
+show();
+})();
+</script>
+</body>
+</html>
