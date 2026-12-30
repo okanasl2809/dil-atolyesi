@@ -1,0 +1,9 @@
+{
+ "v": "2026.12.31-1",
+ "notes": [
+  "🎨 Yeni görünüm: uygulamaya özel \"Atölye\" renkleri (sıcak kâğıt zemin, orman yeşili, safran vurgu). Eski çivit rengini istersen Ayarlar › Görünüm'den seçebilirsin.",
+  "🏙️ Şehrim artık alt menüde kendi sekmesinde.",
+  "✂️ Daha sade ekranlar: uzun açıklamalar kısaldı, ayrıntılar \"Nasıl çalışır?\" altında.",
+  "✅ İlerlemen, puanların ve şehrin aynen duruyor."
+ ]
+}
