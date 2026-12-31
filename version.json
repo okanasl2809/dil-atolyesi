@@ -1,10 +1,9 @@
 {
- "v": "2026.12.31-4",
+ "v": "2026.12.31-5",
  "notes": [
-  "Sınavlar › Konu notları: YDS ve YÖKDİL'de en sık sorulan 9 dil bilgisi konusu; kural tablosu, ipucu, tuzak, örnek ve her konuya 4 soruluk mini test.",
-  "Notlarım: her konuya kendi notunu yaz, genel not defterini kullan; otomatik kaydedilir.",
-  "Sınav takvimi: ÖSYM 2027 YDS, YÖKDİL, e-YDS ve e-YÖKDİL tarihleri, sıradaki sınava geri sayım ve başvuru uyarısı; resmî bağlantılar.",
-  "Sana özel deneme: en zayıf soru tiplerinden ağırlıklı 15 soru.",
-  "İlerlemen ve sonuçların aynen duruyor."
+  "Her beceri için bir site: dinleme (ELLLO), konuşma (Speechling), okuma (ReadTheory), yazma (Hemingway), dil bilgisi (EnglishPage), kelime (Vocabulary.com); nasıl kullanılacağı, uygulamadaki karşılığı ve haftalık plan.",
+  "Yazı netleştirici: İngilizce metnindeki uzun cümleleri, edilgen yapıları, gereksiz zarfları ve sadeleştirilebilir ifadeleri renkle gösterir; okunabilirlik puanı verir. İnternetsiz çalışır.",
+  "Sınavlar › Notlar ve kaynaklar ile Öğren › Dersler'in sonundan açılır.",
+  "İlerlemen ve notların aynen duruyor."
  ]
 }
