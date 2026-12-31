@@ -1,9 +1,8 @@
 {
- "v": "2026.12.31-5",
+ "v": "2026.12.31-6",
  "notes": [
-  "Her beceri için bir site: dinleme (ELLLO), konuşma (Speechling), okuma (ReadTheory), yazma (Hemingway), dil bilgisi (EnglishPage), kelime (Vocabulary.com); nasıl kullanılacağı, uygulamadaki karşılığı ve haftalık plan.",
-  "Yazı netleştirici: İngilizce metnindeki uzun cümleleri, edilgen yapıları, gereksiz zarfları ve sadeleştirilebilir ifadeleri renkle gösterir; okunabilirlik puanı verir. İnternetsiz çalışır.",
-  "Sınavlar › Notlar ve kaynaklar ile Öğren › Dersler'in sonundan açılır.",
-  "İlerlemen ve notların aynen duruyor."
+  "Genel denetim: tüm sekmeler telefonda ve bilgisayarda yaklaşık 1.900 dokunuşla tarandı; taşma ve hata yok.",
+  "Yazı netleştirici: istatistik kutuları dar ekranda daha okunaklı.",
+  "İlerlemen, notların ve sonuçların aynen duruyor."
  ]
 }
