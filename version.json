@@ -1,9 +1,10 @@
 {
- "v": "2026.12.31-3",
+ "v": "2026.12.31-4",
  "notes": [
-  "Sınavlar sekmesi yeniden düzenlendi: önce sınav seçimi ve durumun, sonra hızlı başla, ardından soru tipleri, çalışma araçları ve sınav rehberi.",
-  "Denemeler: tam denemeler, kısa denemeler ve bölüm denemeleri ayrı ayrı; bölüm denemeleri iki sütunda.",
-  "Vurgu rengi turkuaza uyumlu hâle geldi.",
+  "Sınavlar › Konu notları: YDS ve YÖKDİL'de en sık sorulan 9 dil bilgisi konusu; kural tablosu, ipucu, tuzak, örnek ve her konuya 4 soruluk mini test.",
+  "Notlarım: her konuya kendi notunu yaz, genel not defterini kullan; otomatik kaydedilir.",
+  "Sınav takvimi: ÖSYM 2027 YDS, YÖKDİL, e-YDS ve e-YÖKDİL tarihleri, sıradaki sınava geri sayım ve başvuru uyarısı; resmî bağlantılar.",
+  "Sana özel deneme: en zayıf soru tiplerinden ağırlıklı 15 soru.",
   "İlerlemen ve sonuçların aynen duruyor."
  ]
 }
