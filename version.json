@@ -1,9 +1,9 @@
 {
- "v": "2026.12.31-2",
+ "v": "2026.12.31-3",
  "notes": [
-  "Yeni renkler: Türk mavisi (turkuaz) ana renk, sıcak beyaz zemin, az ve yerinde kırmızı. Koyu tema da artık lacivert değil, derin turkuaz.",
-  "Daha sade düğmeler ve kartlar; simge turkuaz.",
-  "Bilgisayarda sol menü artık içeriğin üstüne binmiyor.",
-  "İlerlemen, puanların ve şehrin aynen duruyor."
+  "Sınavlar sekmesi yeniden düzenlendi: önce sınav seçimi ve durumun, sonra hızlı başla, ardından soru tipleri, çalışma araçları ve sınav rehberi.",
+  "Denemeler: tam denemeler, kısa denemeler ve bölüm denemeleri ayrı ayrı; bölüm denemeleri iki sütunda.",
+  "Vurgu rengi turkuaza uyumlu hâle geldi.",
+  "İlerlemen ve sonuçların aynen duruyor."
  ]
 }
