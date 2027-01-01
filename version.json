@@ -1,8 +1,10 @@
 {
- "v": "2026.12.31-6",
+ "v": "2027.01.01-1",
  "notes": [
-  "Genel denetim: tüm sekmeler telefonda ve bilgisayarda yaklaşık 1.900 dokunuşla tarandı; taşma ve hata yok.",
-  "Yazı netleştirici: istatistik kutuları dar ekranda daha okunaklı.",
+  "Yeni yıl denetimi: tarih ve seri hesapları yıl geçişinde doğru çalışıyor; sınav takvimi 2027'ye göre.",
+  "Plan oluştururken ÖSYM sınav günlerini tek dokunuşla seçebilirsin (YDS/1 28 Mart, YÖKDİL/1 28 Şubat…).",
+  "Yavaş internette uygulama artık beklemiyor: 4 saniyede açılmazsa son kaydedilen sürüm açılır.",
+  "Koyu temada kalan eski lacivert yüzeyler ve şehirdeki okunması zor küçük yazılar düzeltildi.",
   "İlerlemen, notların ve sonuçların aynen duruyor."
  ]
 }
